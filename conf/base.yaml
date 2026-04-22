@@ -1,0 +1,18 @@
+nnn:
+  env: prod
+  s3_bucket: "nnn-data-lake-prod"
+  glue_db_prefix: "nnn"
+  checkpoint_base: "s3://nnn-data-lake-prod/_checkpoints"
+  alerts_enabled: true
+  sns_topic_arn: ""   # overridden per env
+  slack_webhook_url: ""
+
+spark:
+  adaptive_enabled: true
+  shuffle_partitions: 200
+  broadcast_threshold_mb: 10
+  kryo_serializer: true
+
+dq:
+  default_min_rows: 1
+  freshness_max_lag_hours: 25

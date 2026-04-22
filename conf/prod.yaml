@@ -1,0 +1,9 @@
+nnn:
+  env: prod
+  s3_bucket: "nnn-data-lake-prod"
+  alerts_enabled: true
+  sns_topic_arn: "arn:aws:sns:ap-southeast-2:123456789012:nnn-pipeline-alerts-prod"
+
+spark:
+  shuffle_partitions: 400
+  broadcast_threshold_mb: 20

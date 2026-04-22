@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "nnn-spark-jobs"
+version = "1.0.0"
+description = "NNN National Broadband Network PySpark ETL jobs and Lambda utilities"
+requires-python = ">=3.10"
+dependencies = [
+    "pyspark>=3.4",
+    "boto3>=1.26",
+    "pyyaml>=6.0",
+    "pyarrow>=12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-mock",
+    "pyspark",
+    "moto[s3,glue,emr,secretsmanager]",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+log_cli = true
+log_cli_level = "INFO"
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_return_any = true
+warn_unused_ignores = true

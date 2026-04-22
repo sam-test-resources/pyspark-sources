@@ -1,0 +1,7 @@
+nnn:
+  env: staging
+  s3_bucket: "nnn-data-lake-staging"
+  alerts_enabled: false
+
+spark:
+  shuffle_partitions: 100

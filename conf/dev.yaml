@@ -1,0 +1,8 @@
+nnn:
+  env: dev
+  s3_bucket: "nnn-data-lake-dev"
+  alerts_enabled: false
+
+spark:
+  shuffle_partitions: 8
+  broadcast_threshold_mb: 5
